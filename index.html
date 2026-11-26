@@ -1,0 +1,423 @@
+
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title> Hassan | Developer</title>
+  <meta name="description" content="Portfolio of M Hassan Raza — Frontend Developer, Designer, Coder." />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+  <!-- ===== HEADER / NAVBAR ===== -->
+  <header class="navbar" id="navbar">
+    <div class="nav-container">
+
+      <a href="#home" class="logo" aria-label="M Hassan home">
+        <span class="logo-badge">MEEr</span>
+      </a>
+
+      <!-- Desktop navigation -->
+      <nav class="nav-links" id="navLinks">
+        <a href="#home" class="nav-link active">Home</a>
+        <a href="#about" class="nav-link">About</a>
+        <a href="#services" class="nav-link">Services</a>
+        <a href="#projects" class="nav-link">Projects</a>
+      </nav>
+
+      <!-- Desktop buttons -->
+      <div class="nav-actions">
+        <button type="button" class="btn btn-primary logout-btn" id="logoutBtn">
+          Logout
+        </button>
+
+        <a href="#contact" class="btn btn-primary get-started-btn">
+          Get Started
+        </a>
+      </div>
+
+      <!-- Hamburger button -->
+      <button
+        class="hamburger"
+        id="hamburger"
+        aria-label="Toggle menu"
+        aria-expanded="false"
+        aria-controls="mobileMenu"
+        type="button"
+      >
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+    </div>
+
+    <!-- Mobile menu -->
+    <div class="mobile-menu" id="mobileMenu">
+      <a href="#home" class="nav-link">Home</a>
+      <a href="#about" class="nav-link">About</a>
+      <a href="#services" class="nav-link">Services</a>
+      <a href="#projects" class="nav-link">Projects</a>
+      <a href="#resume" class="nav-link">Resume</a>
+      <a href="#contact" class="nav-link">Contact</a>
+
+      <button type="button" class="btn btn-primary mobile-logout-btn" id="mobileLogoutBtn">
+        Logout
+      </button>
+
+      <a href="#contact" class="btn btn-primary mobile-cta">
+        Get Started
+      </a>
+    </div>
+  </header>
+
+
+  <!-- ===== HERO / HOME ===== -->
+  <section id="home" class="hero section">
+    <div class="blob blob-blue"></div>
+    <div class="blob blob-yellow"></div>
+
+    <div class="container hero-grid">
+      <div class="hero-text">
+        <h1 class="hero-title">Hi, I'm <span class="accent">M</span><br /><span class="accent">HASSAN</span></h1>
+        <p class="hero-role">Frontend Developer | Designer | Coder</p>
+        <p class="hero-desc">I create modern, responsive, and professional portfolios using React and JavaScript.</p>
+        <a href="#projects" class="btn btn-primary">View My Work</a>
+      </div>
+
+      <div class="hero-image">
+        <div class="image-stack">
+          <div class="stack-card back"></div>
+          <div class="stack-card front">
+            <img src="./images/WhatsApp Image 2026-08-10 at 10.40.12 PM.jpeg" alt="Portrait of M Hassan" />
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ===== ABOUT ===== -->
+  <section id="about" class="about section">
+    <div class="container about-grid">
+      <div class="about-left">
+        <h2 class="about-title">I AM A JUNIOR<br /><span class="accent">SOFTWARE ENGINEER</span></h2>
+        <span class="underline-bar"></span>
+
+        <div class="about-photo">
+          <img src="./images/github_pfp_optimized_250.jpeg" alt="M Hassan standing outdoors" />
+        </div>
+      </div>
+
+      <div class="info-card">
+        <h3 class="card-title accent">Personal Information</h3>
+        <span class="underline-bar small"></span>
+
+        <div class="info-row">
+          <span class="info-label">Name:</span>
+          <span class="info-value">Hasan</span>
+        </div>
+
+        <div class="info-row">
+          <span class="info-label">Email:</span>
+          <a href="mailto:hasanhere994@gmail.com" class="info-value link">hasanhere994@gmail.com</a>
+        </div>
+
+        <div class="info-row">
+          <span class="info-label">Student:</span>
+          <a href="#" class="info-value link">Quest Nawabshah</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ===== SERVICES ===== -->
+  <section id="services" class="services section">
+    <div class="blob blob-yellow bottom-left"></div>
+
+    <div class="container">
+      <div class="section-heading">
+        <p class="eyebrow">SERVICES</p>
+        <span class="underline-bar center"></span>
+        <h2 class="section-title">What i do for My Clients</h2>
+      </div>
+
+      <div class="services-grid">
+        <article class="service-card">
+          <h3><span class="bullet">•</span> WEB DEVELOPMENT</h3>
+          <p>As a web developer, I'm passionate about transforming ideas into websites using technologies React, JavaScript,</p>
+        </article>
+
+        <article class="service-card">
+          <h3><span class="bullet">•</span> APP DEVELOPMENT</h3>
+          <p>App development allows me to turn everyday ideas into powerful digital tools. responsive interfaces.</p>
+        </article>
+
+        <article class="service-card">
+          <h3><span class="bullet">•</span> DESIGNING</h3>
+          <p>I design modern, responsive websites that blend creativity with functionality.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ===== PROJECTS ===== -->
+  <section id="projects" class="projects section">
+    <div class="container">
+      <div class="section-heading">
+        <h2 class="section-title accent">PROJECTS</h2>
+        <span class="underline-bar center"></span>
+        <p class="section-sub">Here are some of my latest works</p>
+      </div>
+
+      <div class="projects-grid">
+
+        <article class="project-card">
+          <h3><span class="bullet">•</span> TABLE MANAGER</h3>
+          <p>Smart web app for managing and organizing table data with interactive UI</p>
+          <a href="https://number-table-mu.vercel.app/" class="btn btn-primary btn-sm">VIEW PROJECT</a>
+        </article>
+
+        <article class="project-card">
+          <h3><span class="bullet">•</span> MISSION HUB</h3>
+          <p>The website for the Organization or company. Full responsive and professional UI. Using REACT JS</p>
+          <a href="https://mission-diploy.vercel.app/" class="btn btn-primary btn-sm">VIEW PROJECT</a>
+        </article>
+
+        <article class="project-card">
+          <h3><span class="bullet">•</span> RAINDOM PASSWORD GEN</h3>
+          <p>Professional UI. Using HTML CSS JAVASCRIPT.</p>
+          <a href="https://password-genrator-xi.vercel.app/" class="btn btn-primary btn-sm">VIEW PROJECT</a>
+        </article>
+
+        <article class="project-card">
+          <h3><span class="bullet">•</span> CONTACT APP</h3>
+          <p>This web is for saving contact in your web. Professional UI. Using HTML CSS JAVASCRIPT</p>
+          <a href="https://contact-app-omega-one.vercel.app/" class="btn btn-primary btn-sm">VIEW PROJECT</a>
+        </article>
+
+        <article class="project-card">
+          <h3><span class="bullet">•</span> BANKING SYSTEM </h3>
+          <p>A friendly greeting app with sleek animations and dynamic background effects.</p>
+          <a href="https://github.com/hasan266-stack/University-Banking-System-" class="btn btn-primary btn-sm">VIEW PROJECT</a>
+        </article>
+
+        <article class="project-card">
+          <h3><span class="bullet">•</span> Hello App</h3>
+          <p>A friendly greeting app with sleek animations and dynamic background effects.</p>
+          <a href="#" class="btn btn-primary btn-sm">VIEW PROJECT</a>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ===== RESUME ===== -->
+  <section id="resume" class="resume section">
+    <div class="container">
+      <div class="section-heading">
+        <h2 class="section-title accent">RESUME</h2>
+        <span class="underline-bar center"></span>
+        <p class="section-sub">Here is my professional profile</p>
+      </div>
+
+      <div class="resume-grid">
+
+        <div class="resume-card">
+          <h3 class="card-title">About Me</h3>
+          <span class="underline-bar small"></span>
+
+          <p>I am a passionate and motivated developer who loves building modern, responsive and user-friendly web applications. I enjoy learning new technologies and turning ideas into clean and functional digital experiences.</p>
+
+          <h4 class="timeline-heading accent">Experience</h4>
+
+          <ul class="timeline">
+            <li>
+              <h5>Frontend Developer</h5>
+              <span class="timeline-date">2025 - <span class="present">Present</span></span>
+              <p>Developing responsive websites and modern user interfaces using HTML, CSS, JavaScript and React.</p>
+            </li>
+
+            <li>
+              <h5>Web Developer</h5>
+              <span class="timeline-date">2025 - 2026</span>
+              <p>Building and maintaining websites focused on performance and clean UI.</p>
+            </li>
+          </ul>
+        </div>
+
+        <div class="resume-card">
+          <h3 class="card-title">Profile</h3>
+          <span class="underline-bar small"></span>
+
+          <div class="profile-row">
+            <span class="profile-label">Name</span>
+            <span class="profile-value">M Hassan Raza</span>
+          </div>
+
+          <div class="profile-row">
+            <span class="profile-label">Role</span>
+            <span class="profile-value">Frontend Developer</span>
+          </div>
+
+          <div class="profile-row">
+            <span class="profile-label">Email</span>
+            <span class="profile-value">hasanhere994@email.com</span>
+          </div>
+
+          <div class="profile-row">
+            <span class="profile-label">Location</span>
+            <span class="profile-value">Pakistan</span>
+          </div>
+
+          <h4 class="skills-heading accent">Skills</h4>
+
+          <div class="skills-tags">
+            <span class="tag">HTML</span>
+            <span class="tag">CSS</span>
+            <span class="tag">JavaScript</span>
+            <span class="tag">React JS</span>
+            <span class="tag">Git &amp; GitHub</span>
+            <span class="tag">Responsive Design</span>
+            <span class="tag">C langauge</span>
+            <span class="tag">Java basic</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ===== CONTACT ===== -->
+  <section id="contact" class="contact section">
+    <div class="container">
+      <div class="section-heading">
+        <h2 class="section-title accent">CONTACT ME</h2>
+        <span class="underline-bar center"></span>
+        <p class="section-sub">Have a project in mind? Let's work together.</p>
+      </div>
+
+      <div class="contact-card">
+
+        <div class="contact-left">
+          <h3>Let's Talk</h3>
+          <p>Feel free to contact me for any project, collaboration, or development opportunity.</p>
+
+          <div class="contact-item">
+            <span class="contact-icon"><i class="fa-regular fa-envelope"></i></span>
+            <div>
+              <p class="contact-label">Email</p>
+              <p class="contact-value">hasanhere994@gmail.com</p>
+            </div>
+          </div>
+
+          <div class="contact-item">
+            <span class="contact-icon"><i class="fa-solid fa-location-dot"></i></span>
+            <div>
+              <p class="contact-label">Location</p>
+              <p class="contact-value">Pakistan</p>
+            </div>
+          </div>
+
+          <div class="contact-item">
+            <span class="contact-icon"><i class="fa-solid fa-arrow-up-right-from-square"></i></span>
+            <div>
+              <p class="contact-label">Availability</p>
+              <p class="contact-value">Available for Projects</p>
+            </div>
+          </div>
+        </div>
+
+        <form class="contact-form" id="contactForm" novalidate>
+          <div class="form-row">
+
+            <div class="form-group">
+              <label for="name">Your Name</label>
+              <input type="text" id="name" name="name" placeholder="Enter your name" required />
+              <span class="error-msg" id="nameError"></span>
+            </div>
+
+            <div class="form-group">
+              <label for="email">Your Email</label>
+              <input type="email" id="email" name="email" placeholder="Enter your email" required />
+              <span class="error-msg" id="emailError"></span>
+            </div>
+
+          </div>
+
+          <div class="form-group">
+            <label for="subject">Subject</label>
+            <input type="text" id="subject" name="subject" placeholder="Enter subject" required />
+            <span class="error-msg" id="subjectError"></span>
+          </div>
+
+          <div class="form-group">
+            <label for="message">Your Message</label>
+            <textarea id="message" name="message" rows="5" placeholder="Write your message..." required></textarea>
+            <span class="error-msg" id="messageError"></span>
+          </div>
+
+          <button type="submit" class="btn btn-primary submit-btn">Send Message</button>
+          <p class="form-success" id="formSuccess">Thanks! Your message has been sent.</p>
+        </form>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <p>&copy; <span id="year"></span> M Hassan Raza. All rights reserved.</p>
+  </footer>
+
+  <button id="backToTop" class="back-to-top" aria-label="Back to top">
+    <i class="fa-solid fa-arrow-up"></i>
+  </button>
+
+
+  <!-- Existing portfolio JavaScript -->
+  <script src="main.js"></script>
+
+  <!-- ===== LOGOUT FUNCTIONALITY ===== -->
+  <script>
+    async function logoutUser() {
+      try {
+        const response = await fetch("/api/logout", {
+          method: "POST"
+        });
+
+        if (response.ok) {
+          window.location.replace("/login.html");
+        } else {
+          alert("Logout failed. Please try again.");
+        }
+
+      } catch (error) {
+        console.error("Logout error:", error);
+        alert("Server connection failed!");
+      }
+    }
+
+    // Desktop Logout button
+    document.getElementById("logoutBtn")
+      ?.addEventListener("click", logoutUser);
+
+    // Mobile Logout button
+    document.getElementById("mobileLogoutBtn")
+      ?.addEventListener("click", logoutUser);
+  </script>
+
+</body>
+</html>

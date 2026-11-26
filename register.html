@@ -1,0 +1,108 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Register | Hassan Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <section class="section">
+        <div class="container">
+
+            <div class="info-card" style="max-width: 500px; margin: auto;">
+
+                <h2 class="card-title accent">Create Account</h2>
+                <p>Join my portfolio website</p>
+
+                <form id="registerForm">
+
+                    <div class="form-group">
+                        <label>Username</label>
+                        <input type="text" id="regUsername"
+                            placeholder="Create username" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label>Email</label>
+                        <input type="email" id="regEmail"
+                            placeholder="Enter email" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label>Password</label>
+                        <input type="password" id="regPassword"
+                            placeholder="Create password" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label>Confirm Password</label>
+                        <input type="password" id="confirmPassword"
+                            placeholder="Confirm password" required>
+                    </div>
+
+                    <button type="submit" class="btn btn-primary submit-btn">
+                        Create Account
+                    </button>
+
+                </form>
+
+                <p style="margin-top: 20px;">
+                    Already have an account?
+                    <a href="login.html" class="accent">Login</a>
+                </p>
+
+            </div>
+
+        </div>
+    </section>
+
+    <script>
+        const registerForm = document.getElementById("registerForm");
+
+        registerForm.addEventListener("submit", async function(event) {
+            event.preventDefault();
+
+            const username = document.getElementById("regUsername").value.trim();
+            const email = document.getElementById("regEmail").value.trim();
+            const password = document.getElementById("regPassword").value;
+            const confirmPassword = document.getElementById("confirmPassword").value;
+
+            if (password !== confirmPassword) {
+                alert("Passwords do not match!");
+                return;
+            }
+
+            try {
+                const response = await fetch("/api/register", {
+                    method: "POST",
+                    headers: {
+                        "Content-Type": "application/json"
+                    },
+                    body: JSON.stringify({
+                        username,
+                        email,
+                        password
+                    })
+                });
+
+                const data = await response.json();
+
+                if (response.ok) {
+                    alert(data.message);
+                    window.location.href = "/login.html";
+                } else {
+                    alert(data.message);
+                }
+
+            } catch (error) {
+                alert("Server connection failed!");
+            }
+        });
+    </script>
+
+</body>
+</html>
